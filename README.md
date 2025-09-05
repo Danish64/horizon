@@ -1,7 +1,3 @@
-Here’s a clean **README.md** draft for your **frontend app** (Horizon).
-
----
-
 # Horizon
 
 --- This project is solution to the problems I have when I am creating videos for Youtube ---
